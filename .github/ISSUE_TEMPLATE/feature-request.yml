@@ -1,0 +1,22 @@
+name: Suggest a feature
+description: Share an idea to make Dynamic Taskbar more useful.
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: What are you trying to do?
+      description: Describe the task and what slows you down today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: Describe how you would like Dynamic Taskbar to behave.
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples or screenshots
+      description: Share any examples that explain the idea. Remove private information from attachments.

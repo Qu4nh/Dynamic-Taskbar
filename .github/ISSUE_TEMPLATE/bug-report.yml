@@ -1,0 +1,29 @@
+name: Report a bug
+description: Tell us about something that is not working as expected.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe what you saw and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open...
+        2. Click...
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Windows and taskbar setup
+      description: Include your Windows build, display scaling, and taskbar layout if relevant.
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots or additional details
+      description: Remove API keys, email addresses, and private information before attaching anything.
